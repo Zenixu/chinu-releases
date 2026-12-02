@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.0/latest.apk",
-  "notes": "taman: TURN aktif"
+  "versionCode": 12,
+  "versionName": "2.1",
+  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.1/latest.apk",
+  "notes": "taman: abaikan sinyal basi, reset kandidat per sesi"
 }
