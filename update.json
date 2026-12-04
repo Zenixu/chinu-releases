@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.4/latest.apk",
-  "notes": "notifikasi lokal + progress unduh"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.5/latest.apk",
+  "notes": "package baru com.chinu.app + push FCM"
 }
