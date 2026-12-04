@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.1/latest.apk",
-  "notes": "taman: abaikan sinyal basi, reset kandidat per sesi"
+  "versionCode": 13,
+  "versionName": "2.2",
+  "url": "https://github.com/Zenixu/chinu-releases/releases/download/v2.2/latest.apk",
+  "notes": "sinkron buku: cegah cache basi menimpa data"
 }
